@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>何氏秋鴛 - Profile</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500&family=Noto+Sans+TC:wght@300;400&display=swap');
+
+    :root {
+      --soft-cream: #fdfcf8;
+      --soft-pink: #fef2f2;
+      --text-main: #555555;
+      --accent-brown: #bcaaa4;
+    }
+
+    body {
+      background-color: #f7f3f0; 
+      font-family: 'Noto Sans TC', sans-serif;
+      margin: 0;
+      padding: 60px 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .card {
+      max-width: 460px;
+      width: 100%;
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 40px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.02);
+      position: relative;
+    }
+
+    /* Tai mèo tối giản tinh tế */
+    .profile-header {
+      text-align: center;
+      position: relative;
+      margin-bottom: 30px;
+    }
+
+    .img-wrap {
+      display: inline-block;
+      position: relative;
+    }
+
+    .img-wrap::before, .img-wrap::after {
+      content: "";
+      position: absolute;
+      top: -5px;
+      width: 22px;
+      height: 18px;
+      background: var(--soft-pink);
+      border-radius: 45% 45% 0 0;
+    }
+    .img-wrap::before { left: 12px; transform: rotate(-20deg); }
+    .img-wrap::after { right: 12px; transform: rotate(20deg); }
+
+    .profile-img {
+      width: 110px;
+      height: 110px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid white;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+      position: relative;
+      z-index: 1;
+    }
+
+    h1 {
+      font-family: 'Noto Serif TC', serif;
+      font-size: 1.8rem;
+      margin: 15px 0 5px 0;
+      color: #333;
+      letter-spacing: 2px;
+    }
+
+    .info-line {
+      font-size: 0.85rem;
+      color: var(--accent-brown);
+      margin-bottom: 25px;
+      letter-spacing: 1px;
+    }
+
+    .about-box {
+      line-height: 1.8;
+      font-size: 0.95rem;
+      color: var(--text-main);
+      text-align: justify;
+      background: var(--soft-cream);
+      padding: 22px;
+      border-radius: 18px;
+      position: relative;
+      border: 1px solid #f2eee9;
+    }
+
+    /* Icon mèo nhỏ ở góc */
+    .about-box::after {
+      content: "🐾";
+      position: absolute;
+      bottom: 10px;
+      right: 15px;
+      font-size: 18px;
+      opacity: 0.4;
+    }
+
+    .gallery {
+      display: flex;
+      gap: 12px;
+      margin: 25px 0;
+    }
+
+    .gallery img {
+      width: 50%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+
+    .gallery img:hover {
+      opacity: 0.9;
+    }
+
+    .footer {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .footer a {
+      text-decoration: none;
+      color: var(--accent-brown);
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .footer a:hover {
+      color: #8d6e63;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="profile-header">
+      <div class="img-wrap">
+        <img src="images/uyen.jpeg" alt="何氏秋鴛" class="profile-img">
+      </div>
+      <h1>何氏秋鴛</h1>
+      <div class="info-line">🇻🇳 越南 • 26 歲 • 🐈 恬靜生活</div>
+    </div>
+
+    <div class="about-box">
+      你好！我是<b>何氏秋鴛</b>。✨<br>
+      目前在台灣學習與生活。26 歲的我，喜歡在安靜的午後看一場電影，或是戴上耳機沉浸在音樂的世界裡。我也熱愛旅行，喜歡走訪不同的城市感受當地的文化氣息。希望能與同樣熱愛生活的你，分享這份簡單而美好的日常。
+    </div>
+
+    <div class="gallery">
+      <img src="images/photo1u.JPG" alt="Travel & Life 1">
+      <img src="images/photo2u.JPG" alt="Travel & Life 2">
+    </div>
+
+    <div class="footer">
+      <a href="mailto:uyen@example.com">Email</a>
+      <a href="#">Instagram</a>
+    </div>
+  </div>
+
+</body>
+</html>
